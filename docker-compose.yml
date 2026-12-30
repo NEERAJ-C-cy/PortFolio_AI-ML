@@ -1,0 +1,10 @@
+# One-command local serving:   docker compose up --build
+# Then open http://localhost:8080
+services:
+  portfolio:
+    build: .
+    image: neeraj-portfolio:latest
+    container_name: neeraj-portfolio
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
